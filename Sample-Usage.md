@@ -22,3 +22,14 @@ To show the versatility of the tool, for this example we selected different algo
 
 # Running RELOAD
 When everything is set, the user should press the RELOAD! button on the bottom of the GUI. This will start the process of selecting algorithms and executing anomaly detection. When the process completes, RELOAD will open a window that summarizes results, as shown in Figure 7.
+
+# RELOAD Outputs
+The GUI containing the outputs of the experiments can be seen in Figure 7 and Figure 8. 
+
+The first tab to be seen is the “Summary” tab: RELOAD shows a row for each couple <algorithm, data set> analysed. Each row reports on i) the data set, ii) the algorithm, iii) the most performing pair of selection policy and voting strategy, according to the target metric, iv) the percentage of labelled anomalies over all data points in the ED, and v) the score of the target metric. More in detail, this view allows to see which algorithm reached higher metric scores, or rather the optimal algorithm for the dataset or the system under investigation. In addition, for each sliding window algorithm the user selected (SPS in the example), RELOAD will show metric scores for each combination of selection policy and window size the user set through GUI.
+
+As a side note, we can observe how in this case running HBOS and KMEANS algorithm together - combining anomaly checkers using either one of the two algorithms - allowed improving metric scores with respect to executing either HBOS or KMEANS independently. In addition, by looking at SPS results, it is easy to observe that the usage of wider sliding windows does not help SPS in identifying attacks i.e., the wider the window, the lower the F-Measure.
+
+In addition, the GUI shows detail of all combinations of data sets and algorithms for the different selection policies and voting strategies. An example is in Figure 8: given the HBOS and KMEANS algorithm on our case study, it shows the metrics computed for the selection policies BEST 3, FILTERED 5, FILTERED 10 and the voting strategies ALL, HALF, 1. 
+
+It is worth noticing that the voting strategy severely impacts the performance of the algorithm under evaluation. Intuitively, the 1 strategy reduces the amount of false negatives (FN); instead, achieving consensus among several anomaly checkers composing the ensemble, e.g., the ALL strategy, reduces the number of false alarms (FP). This can also be verified from the FN and FP columns in Figure 8 – see FILTERED 5 – ALL that does not have FPs, while FILTERED 5 – 1 does not have FNs.
