@@ -95,10 +95,10 @@ Alternatively, the voter contains the following default voting strategies [33]:
 ### GUI
 A simple and intuitive UI allows importing inputs and showing outputs.
 
-![RELOAD Methodology](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/Methodology.png)
-
 ## Methodology Used by the Tool
 The workflow of RELOAD is depicted in the figure. From left to right, we can observe four phases, namely initial, training, optimization and evaluation. A background process is in charge of automating the execution of the various steps.
+
+![RELOAD Methodology](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/Methodology.png)
 
 ### Initial Phase
 The operations in the initial phase are performed only once, when setting up the evaluation. The training data TD is an input of this phase, as well as the feature selection strategies FSS the user wants to apply. The indicators are automatically selected according to FSS, removing those not useful for anomaly detection. Selected indicators may then be combined creating composed indicators; selected indicators and composed indicators build the filtered indicators.
