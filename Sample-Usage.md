@@ -12,7 +12,9 @@ We applied previous and less-stable versions of RELOAD to different case studies
 After downloading the ZIP file of the dataset, we observe that the dataset is partitioned in two (CSV) files, one for training and the other one for testing. The structure of the two files is the same, expect for an unlabelled column in the training set – the first one – that we remove due to the lack of information. The resulting data is structured in 42 columns, with respectively 125.973 and 10.000 data points for train and test set. The last column shows the label for each data point, that can be either normal (43.3% of the test set), or representing an attack dos (33.3%), probe (10.5%), r2l (12.0%), or u2r (0.9%). Information on the attacks are not reported in the portal, we assume that they cover the same categories as their KDDCup [12] and NSL-KDD [9] datasets. All but columns 2 and 42 (1 and 41 if zero-based numbering) are numeric, meaning that RELOAD can process them without needing further categorizations.
 
 # Configuring RELOAD
-Once started, RELOAD shows the GUI in Figure 3.
+Once started, RELOAD shows the GUI below.
+
+![Main UI](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/RELOAD_UI.png)
 
 ## Setup Box
 Starting from the “Setup” box, we first want to define the reference metric e.g., F-Measure in Figure 3) and strategies to select indicators/features and aggregate them to create composed indicators. For this case study we selected VARIANCE(3) and INFORMATION_GAIN(0.05) feature selection strategies. 
@@ -27,14 +29,18 @@ The “Path” box should not need further adaptations. Only note that the defau
 ## Data Analysis Box
 Here the user can i) define the data loader(s), and ii) select algorithms. 
 
-When a new data loader has to be defined, as it is the case for this kaggle dataset, pressing the “Create Loader” button in the “Data Analysis” box allows to choose a file name and opens the GUI in Figure 6. We filled the fields of the id_kaggle.loader loader in the figure as follows. 
+When a new data loader has to be defined, as it is the case for this kaggle dataset, pressing the “Create Loader” button in the “Data Analysis” box allows to choose a file name and opens the GUI below. We filled the fields of the id_kaggle.loader loader in the figure as follows. 
+
+![loaders UI](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/Loaders_GUI.png)
 
 The CSV files were put in datasets/intrusion_detection_kaggle folder: we specified train and test file in the TRAIN_CSV_FILE and VALIDATION_CSV_FILE items. Then, we chose to analyse the performances of RELOAD in identifying probe attacks in this dataset. Therefore, we FAULTY_TAGS fields to “probe” and the SKIP_ROWS fields to “dos”, “u2r”, “r2l”, or rather the remaining attacks we are not interested in. Note that labels are used in the training phase to rank anomaly checkers rather than being provided to algorithms, which work in an unsupervised fashion. We select 50 batches both for training and for validation i.e., RUN_IDS fields, considering batches of 200 data points, as specified by EXPERIMENT_ROWS. Lastly, we specified the LABEL_COLUMN containing labels in zero-based numbering, and the columns to be skipped (see SKIP_COLUMNS field in Figure 7).
 
 To show the versatility of the tool, for this example we selected different algorithms as HBOS, KMeans and LOF, a sliding window algorithm (SPS), and a combination of two notoriously fast algorithms such as HBOS and KMeans. 
 
 # Running RELOAD
-When everything is set, the user should press the RELOAD! button on the bottom of the GUI. This will start the process of selecting algorithms and executing anomaly detection. When the process completes, RELOAD will open a window that summarizes results, as shown in Figure 7.
+When everything is set, the user should press the RELOAD! button on the bottom of the GUI. This will start the process of selecting algorithms and executing anomaly detection. When the process completes, RELOAD will open a window that summarizes results, as shown below.
+
+
 
 # RELOAD Outputs
 The GUI containing the outputs of the experiments can be seen in Figure 7 and Figure 8. 
