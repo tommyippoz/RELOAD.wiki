@@ -19,7 +19,7 @@ Once started, RELOAD shows the GUI below.
 ## Setup Box
 Starting from the “Setup” box, we first want to define the reference metric e.g., F-Measure in the Figure), strategies to select features and aggregate them to create aggregated features. For this case study we selected VARIANCE(3) and INFORMATION_GAIN(0.05) as feature selection strategies. 
 
-![FS UI](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/FeatureSelection_UI.png)
+![FS UI](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/FeatureSelection_UI.png)
 
 The other option of the “Setup” box allow choosing how to aggregate features i.e. n-dimensional feature spaces, which for this case study is executed whenever the Pearson correlation index between two or more selected indicators is more than 0.8 – PEARSON(0.8) -, and to choose which of the phases in the Figure the user wants to execute. 
 To the sake of this case study, we will run all the phases of RELOAD, thus checking all the Feature Selection, Training, Optimization and Evaluation checkboxes. Note that these are not always mandatory and can be executed separately by ticking/unticking checkboxes.  
@@ -43,9 +43,9 @@ To show the versatility of the tool, for this example we selected different algo
 # Running RELOAD
 When everything is set, the user should press the RELOAD! button on the bottom of the GUI. This will start the process of selecting algorithms and executing anomaly detection. When the process completes, RELOAD will open a window that summarizes results as shown below.
 
-![summary output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Summary_GUI.png)
+![summary output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Summary.png)
 
-![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/RELOAD_Detail.png)
+![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Detail.png)
 
 # RELOAD Outputs
 The first tab to be seen is the “Summary” tab: RELOAD shows a row for each couple <algorithm, data set> analysed. Each row reports on i) the data set, ii) the algorithm, iii) the most performing pair of selection policy and voting strategy, according to the target metric, iv) the percentage of labelled anomalies over all data points in the ED, and v) the score of the target metric. More in detail, this view allows to see which algorithm reached higher metric scores, or rather the optimal algorithm for the dataset or the system under investigation. In addition, for each sliding window algorithm the user selected (SPS in the example), RELOAD will show metric scores for each combination of selection policy and window size the user set through GUI.
