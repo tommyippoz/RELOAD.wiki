@@ -13,7 +13,7 @@ After downloading the ZIP file of the dataset, we observe that the dataset is pa
 
 # Configuring RELOAD
 Once started, RELOAD shows the GUI below.
-RELOAD/tree/Developer/documentation/wiki_images
+
 ![Main UI](https://github.com/tommyippoz/RELOAD/tree/Developer/documentation/wiki_images/RELOAD_UI.png)
 
 ## Setup Box
