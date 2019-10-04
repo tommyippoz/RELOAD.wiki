@@ -56,5 +56,12 @@ In addition, the GUI shows detail of all combinations of data sets and algorithm
 
 The detailed view shows other 3 viewpoints of RELOAD activity.
 
+![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/SelectedFeatures.png)
 
 Clicking the "Selected Features" button opens the picture above, which contains the list of available features, along with the scores feature selectors assigned to them, and an indication (true/false) about the final result of the selection process. Features labelled with true were selected by the tool and used to build dataseries for algorithms.
+
+Instead, by clicking "Training Detail" it is possible to observe all the couples <algorithm, selected feature> which RELOAD explored, trying to understand which feature had better sinergy with the algorithm. The figure below reports on the combined execution of two algorithms, HBOS and KMEANS. As it is possible to observe, different combinations of feature and algorithm appear in the figure, showing how - in this case - the feature "service" allowed both algorithms to reach their maximum scores.
+
+![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/TrainingDetail.png)
+
+Lastly, 
