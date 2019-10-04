@@ -14,7 +14,7 @@ After downloading the ZIP file of the dataset, we observe that the dataset is pa
 # Configuring RELOAD
 Once started, RELOAD shows the GUI below.
 
-![Main UI](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/RELOAD_UI.png)
+![Main UI](https://github.com/tommyippoz/RELOAD/documentation/wiki_images/RELOAD_UI.png)
 
 ## Setup Box
 Starting from the “Setup” box, we first want to define the reference metric e.g., F-Measure in the Figure), strategies to select features and aggregate them to create aggregated features. For this case study we selected VARIANCE(3) and INFORMATION_GAIN(0.05) as feature selection strategies. 
