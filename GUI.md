@@ -5,7 +5,7 @@ The RELOAD GUI helps setting parameters, selecting algorithms and data sets, and
 
 ### Setup Box
 
-From top to bottom, the user performs the following actions. First, the user selects the target metric. Second, the output format is selected: the default option null provides textual information, while the option GRAPH creates summarizing graphs. We do not detail here on this feature for brevity, but it just creates bar charts with the x-axis containing the data points, and the y-axis reporting the number of anomaly checkers raising an anomaly (a chart is created for each combination of algorithm, data set, voting strategy and selection policy).
+From top to bottom, the user performs the following actions. First, the user selects the target metric. Second, the output format is selected: the default option 'null' provides textual information, while the option GRAPH creates summarizing graphs. We do not detail here on this feature for brevity, but it just creates bar charts with the x-axis containing the data points, and the y-axis reporting the number of anomaly checkers raising an anomaly (a chart is created for each combination of algorithm, data set, voting strategy and selection policy). Note that this option is quite verbose and slows down RELOAD a lot, so try to avoid it unless you need very detailed information.
 
 ![feature selection](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/FeatureSelection_UI.png)
 
