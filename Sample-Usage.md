@@ -17,9 +17,10 @@ Once started, RELOAD shows the GUI below.
 ![Main UI](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/RELOAD_UI.png)
 
 ## Setup Box
-Starting from the “Setup” box, we first want to define the reference metric e.g., F-Measure in Figure 3) and strategies to select indicators/features and aggregate them to create composed indicators. For this case study we selected VARIANCE(3) and INFORMATION_GAIN(0.05) feature selection strategies. 
+Starting from the “Setup” box, we first want to define the reference metric e.g., F-Measure in the Figure), strategies to select features and aggregate them to create aggregated features. For this case study we selected VARIANCE(3) and INFORMATION_GAIN(0.05) as feature selection strategies. 
 
-The other options of the “Setup” box allow choosing how to create composed indicators, which for this case study is executed whenever the Pearson correlation index between two or more selected indicators is more than 0.8 – PEARSON(0.8) -, and to choose which of the phases in Figure 3 the user wants to execute. To the sake of this case study, we will run all the phases of RELOAD, thus checking all the Feature Selection, Training, Optimization and Evaluation checkboxes.  
+The other option of the “Setup” box allow choosing how to aggregate features i.e. n-dimensional feature spaces, which for this case study is executed whenever the Pearson correlation index between two or more selected indicators is more than 0.8 – PEARSON(0.8) -, and to choose which of the phases in the Figure the user wants to execute. 
+To the sake of this case study, we will run all the phases of RELOAD, thus checking all the Feature Selection, Training, Optimization and Evaluation checkboxes. Note that these are not always mandatory and can be executed separately by ticking/unticking checkboxes.  
 
 We also proceed with a 10-fold sampling of the training set as widely suggested [34] in the literature.
 
