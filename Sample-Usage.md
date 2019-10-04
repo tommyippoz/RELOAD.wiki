@@ -45,13 +45,16 @@ When everything is set, the user should press the RELOAD! button on the bottom o
 
 ![summary output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Summary.png)
 
-![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Detail.png)
-
 # RELOAD Outputs
 The first tab to be seen is the “Summary” tab: RELOAD shows a row for each couple <algorithm, data set> analysed. Each row reports on i) the data set, ii) the algorithm, iii) the most performing pair of selection policy and voting strategy, according to the target metric, iv) the percentage of labelled anomalies over all data points in the ED, and v) the score of the target metric. More in detail, this view allows to see which algorithm reached higher metric scores, or rather the optimal algorithm for the dataset or the system under investigation. In addition, for each sliding window algorithm the user selected (SPS in the example), RELOAD will show metric scores for each combination of selection policy and window size the user set through GUI.
 
-As a side note, we can observe how in this case running HBOS and KMEANS algorithm together - combining anomaly checkers using either one of the two algorithms - allowed improving metric scores with respect to executing either HBOS or KMEANS independently. In addition, by looking at SPS results, it is easy to observe that the usage of wider sliding windows does not help SPS in identifying attacks i.e., the wider the window, the lower the F-Measure.
+As a side note, by looking at SPS results it is easy to observe that the usage of wider sliding windows does not help SPS in identifying attacks i.e., the wider the window, the lower the F-Measure.
 
-In addition, the GUI shows detail of all combinations of data sets and algorithms for the different selection policies and voting strategies. An example is in the figure showing the detailed outputs: given the HBOS and KMEANS algorithm on our case study, it shows the metrics computed for the selection policies BEST 3, FILTERED 5, FILTERED 10 and the voting strategies ALL, HALF, 1. 
+![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Detail.png)
 
-It is worth noticing that the voting strategy severely impacts the performance of the algorithm under evaluation. Intuitively, the 1 strategy reduces the amount of false negatives (FN); instead, achieving consensus among several anomaly checkers composing the ensemble, e.g., the ALL strategy, reduces the number of false alarms (FP). This can also be verified from the FN and FP columns in Figure 8 – see FILTERED 5 – ALL that does not have FPs, while FILTERED 5 – 1 does not have FNs.
+In addition, the GUI shows detail of all combinations of data sets and algorithms for the different selection policies and voting strategies. The picture shows metric scores obtained in the training set and on the evaluation set. Metric scores obtained on the two sets should not differ a lot. If huge differences are reported, the user should try to raise the K parameter of the K-Fold validation, to limit overfitting.
+
+The detailed view shows other 3 viewpoints of RELOAD activity.
+
+
+Clicking the "Selected Features" button opens the picture above, which contains the list of available features, along with the scores feature selectors assigned to them, and an indication (true/false) about the final result of the selection process. Features labelled with true were selected by the tool and used to build dataseries for algorithms.
