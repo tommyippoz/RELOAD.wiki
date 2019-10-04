@@ -34,7 +34,7 @@ Here the user can i) define the data loader(s), and ii) select algorithms.
 
 When a new data loader has to be defined, as it is the case for this kaggle dataset, pressing the “Create Loader” button in the “Data Analysis” box allows to choose a file name, type of the source (CSV or ARFF - CSV in this case) and opens the GUI below. We filled the fields of the id_kaggle.loader loader in the figure as follows. 
 
-![loaders UI](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/Loaders_GUI.png)
+![loaders UI](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Loaders_GUI.png)
 
 The CSV files were put in datasets/intrusion_detection_kaggle folder: we specified train and test file in the TRAIN_FILE and VALIDATION_FILE items. Then, we chose to analyse the performances of RELOAD in identifying *probe* attacks in this dataset. Therefore, we FAULTY_TAGS fields to “probe” and the SKIP_ROWS fields to “dos”, “u2r”, “r2l”, or rather the remaining attacks we are not interested in. Note that labels are used in the training phase to rank anomaly checkers rather than being provided to algorithms, which work in an unsupervised fashion. We select 50 batches both for training and for validation i.e., RUN_IDS fields, considering batches of 200 data points, as specified by EXPERIMENT_ROWS. Lastly, we specified the LABEL_COLUMN containing labels (xAttack), and the columns to be skipped ("protocol_type", see SKIP_COLUMNS field in the figure).
 
@@ -43,9 +43,9 @@ To show the versatility of the tool, for this example we selected different algo
 # Running RELOAD
 When everything is set, the user should press the RELOAD! button on the bottom of the GUI. This will start the process of selecting algorithms and executing anomaly detection. When the process completes, RELOAD will open a window that summarizes results as shown below.
 
-![summary output](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/Summary_GUI.png)
+![summary output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/Summary_GUI.png)
 
-![output](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/RELOAD_Detail.png)
+![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/RELOAD_Detail.png)
 
 # RELOAD Outputs
 The first tab to be seen is the “Summary” tab: RELOAD shows a row for each couple <algorithm, data set> analysed. Each row reports on i) the data set, ii) the algorithm, iii) the most performing pair of selection policy and voting strategy, according to the target metric, iv) the percentage of labelled anomalies over all data points in the ED, and v) the score of the target metric. More in detail, this view allows to see which algorithm reached higher metric scores, or rather the optimal algorithm for the dataset or the system under investigation. In addition, for each sliding window algorithm the user selected (SPS in the example), RELOAD will show metric scores for each combination of selection policy and window size the user set through GUI.
