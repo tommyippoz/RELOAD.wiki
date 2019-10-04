@@ -64,4 +64,6 @@ Instead, by clicking "Training Detail" it is possible to observe all the couples
 
 ![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/TrainingDetail.png)
 
-Lastly, 
+Lastly, the "Plot Results" button shows a new window which depicts a bar chart: on the X axis the user will find the algorithm score (a real number), while the Y axis reports on the frequency. Bars will be as high as the number of data points (rows if files) of the evaluation set that were scored by the algorithm with the same number. Red bars represent data points which are labeled as anomalies in the evaluation set, while blue bars represent the amount of normal data points which were assigned by the algorithm to a given score.
+
+![output](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/wiki_images/ScoresHistogram.png)
