@@ -15,4 +15,6 @@ And, as additional references of works in which RELOAD was used,
 * Falcão, F., Zoppi, T., Silva, C. B. V., Santos, A., Fonseca, B., Ceccarelli, A., & Bondavalli, A. (2019, April). Quantitative comparison of unsupervised anomaly detection algorithms for intrusion detection. In Proceedings of the 34th ACM/SIGAPP Symposium on Applied Computing (pp. 318-327), ACM. DOI: 10.1145/3297280.3297314
 
 Video Resources:
-[Intro to RELOAD](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/videos/RELOAD_Intro.mkv)
+* [Intro to RELOAD](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/videos/RELOAD_Intro.mkv)
+* [RELOAD Parameters](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/videos/RELOAD_Parameters.mkv)
+* [Sample Usage](https://github.com/tommyippoz/RELOAD/blob/Developer/documentation/videos/RELOAD_SampleUsage.mp4)
