@@ -1,8 +1,8 @@
 The tool is provided under [AGPLv3](https://www.gnu.org/licenses/agpl-3.0.en.html) License.
 
 The license is inherited from the embedded [WEKA](https://www.cs.waikato.ac.nz/ml/weka/) and [ELKI](https://elki-project.github.io/) frameworks.
-* ELKI (0.7.1): inherited files are in ippoz.reload.algorithm.elki and subpackages
-* WEKA (3.7.0): inherited files are in ippoz.reload.algorithm.weka and subpackages
+* ELKI (0.7.1): inherited files are in ippoz.reload.algorithm.elki.support and subpackages
+* WEKA (3.7.0): inherited files are in ippoz.reload.algorithm.weka.support and subpackages
 
 # Summary
 
