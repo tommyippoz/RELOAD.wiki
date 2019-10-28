@@ -4,6 +4,26 @@ The license is inherited from the embedded [WEKA](https://www.cs.waikato.ac.nz/m
 * ELKI (0.7.1): inherited files are in ippoz.reload.algorithm.elki.support and subpackages
 * WEKA (3.7.0): inherited files are in ippoz.reload.algorithm.weka.support and subpackages
 
+ELKI-related files embed the following text for license compliance.
+
+"This file is part of RELOAD but it was inherited by ELKI, and updated under AGPLv3 License.
+Changes regard its new inheritance to ELKIAlgorithm<V>, which is used by RELOAD to provide 
+a common layer of functionalities that are shared among algorithms inherited by ELKI.
+Methods to be overridden include:
+* public loadFile(String filename);
+* public List<Double> getScoresList();
+* public String getAlgorithmName();
+* public void printFile(File file);
+* public Object run(Database db, Relation<V> relation);
+Other functions may be added to support the functionalities above."
+
+WEKA-related files embed the following text for license compliance.
+
+"This file is part of RELOAD but it was inherited by WEKA, and updated under AGPLv3 License.
+Changes regard the function buildClassifier, to store results in an array which becomes a new parameter of the class.
+The array can then be saved to file (printScores function) and then load from the file (loadScores function)
+Other functions may be added to support the functionalities above.
+
 # Summary
 
 The GNU AGPLv3 license is an open source and copyleft license that includes no warranties. For precise requirements, you must read the full license text, but an overly simplified summary is: You are allowed to modify the source code, but you probably cannot include it in your commercial product: If you give others access to a modified version in source code, binary or allow the interaction with it over a network, you must be willing to share your modifications under the same license. The software is provided without any warranty, even without the implied warranty of merchantability or fitness for a particular purpose.
