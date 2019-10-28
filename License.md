@@ -15,14 +15,15 @@ Methods to be overridden include:
 * public String getAlgorithmName();
 * public void printFile(File file);
 * public Object run(Database db, Relation<V> relation);
+
 Other functions may be added to support the functionalities above."
 
 WEKA-related files embed the following text for license compliance.
 
 "This file is part of RELOAD but it was inherited by WEKA, and updated under AGPLv3 License.
 Changes regard the function buildClassifier, to store results in an array which becomes a new parameter of the class.
-The array can then be saved to file (printScores function) and then load from the file (loadScores function)
-Other functions may be added to support the functionalities above.
+The array can then be saved to file (printScores function) and then load from the file (loadScores function).
+Other functions may be added to support the functionalities above."
 
 # Summary
 
