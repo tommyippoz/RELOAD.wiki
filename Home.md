@@ -8,7 +8,7 @@ For further information, please refer to the tabs of this WIKI.
 
 To cite, and therefore, support, our work, please consider citing
 
-Zoppi, T., Ceccarelli, A., & Bondavalli, A. (2019). Evaluation of Anomaly Detectors Made Easy with RELOAD. To appear at 30th International Symposium on Software Reliability Engineering (ISSRE 2019), Oct 2019.
+* Zoppi, T., Ceccarelli, A., & Bondavalli, A. (2019). Evaluation of Anomaly Detectors Made Easy with RELOAD. To appear at 30th International Symposium on Software Reliability Engineering (ISSRE 2019), Oct 2019.
 
 And, as additional references of works in which RELOAD was used, 
 
