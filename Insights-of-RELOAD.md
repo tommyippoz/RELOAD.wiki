@@ -42,7 +42,7 @@ Some of the algorithms were implemented by RELOAD users, while most of them were
 * LibSVM (One-Class SVM) 
 and embedded in the code thanks to the AGPL licensing. We thank authors of these three frameworks for their very relevant work. 
 
-![Algorithms and Families](https://github.com/tommyippoz/RELOAD/tree/master/RELOAD/doc/algfamilies.png)
+![Algorithms and Families](https://github.com/tommyippoz/RELOAD/blob/master/RELOAD/doc/images/algfamilies.png)
 
 ### Metrics
 The tool computes the most relevant metrics for evaluating anomaly detectors [6], as they were selected surveying research papers. Built-in metrics are reported and discussed in Section III. This offers a comprehensive evaluation with the default configuration of RELOAD. New metrics can be defined if needed.
