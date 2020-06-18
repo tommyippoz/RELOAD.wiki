@@ -8,7 +8,16 @@ RELOAD provides functionalities specific for the evaluation of anomaly detection
 Our tool can load data from different kinds of data sources, that may either be CSV or ARFF textual files while a support for data streams is currently under development. In addition, it provides outputs results in CSV files that can be easily manipulated, alongside with PNG images that can be saved by the user, if needed.
 
 ### Feature Selection
-Once datasets are loaded, the user may want and should apply feature selection techniques [16], to filter out indicators that will not provide algorithms with actionable data for the purpose of identifying errors or attacks. While some built-in strategies are customized, e.g., variance, Pearson correlation [16], a big pool of feature selection strategies as information gain stem from the implementations in the WEKA [5] framework.
+Once datasets are loaded, the user may want and should apply feature selection techniques [16], to filter out indicators that will not provide algorithms with actionable data for the purpose of identifying errors or attacks. While some built-in strategies are customized, e.g., variance, Pearson correlation [16], a big pool of feature selection strategies as information gain stem from the implementations in the WEKA [5] framework. Currently Implemented feature selectors are:
+* Variance
+* Pearson Correlation
+* Chi-Squared - WEKA
+* Information Gain - WEKA
+* Gain Ratio - WEKA
+* Principal Component Analysis - WEKA
+* (Wrapper) Random Forest - WEKA
+* (Wrapper) J48 Tree - WEKA
+* (Wrapper) OneR ranker - WEKA
 
 ### Algorithms
 RELOAD is able to integrate existing algorithms as well as novel algorithms written by RELOAD users. Further, it offers the opportunity to run different algorithms on data sets and collect scores. To facilitate comparison, RELOAD includes the following algorithms, which are listed below also reporting on the family(ies) they belong, according to categorizations in [1], [15]: 
@@ -25,13 +34,15 @@ RELOAD is able to integrate existing algorithms as well as novel algorithms writ
 * ABOD [24] - Angle-based
 * FastABOD [24] - Angle-Based, Neighbour
 * Self-Organizing Maps [] - Neural Network
+* Sparse Density Observers (SDO) [] - Density
+* Local-Density Cluster-based outlier factor (LDCOF) [] - Clustering, Density
 Some of the algorithms were implemented by RELOAD users, while most of them were imported from 
-* ELKI (KMeans, ABOD, FastABOD, LOF, COF, kNN, ODIN, DBSCAN, SOS, ISOS 
+* ELKI (KMeans, ABOD, FastABOD, LOF, COF, kNN, ODIN, DBSCAN, SOS, ISOS) 
 * WEKA (IsolationForests) or 
 * LibSVM (One-Class SVM) 
 and embedded in the code thanks to the AGPL licensing. We thank authors of these three frameworks for their very relevant work. 
 
-![Algorithms and Families](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/FeatureSelection_UI.png)
+![Algorithms and Families](https://github.com/tommyippoz/RELOAD/tree/master/RELOAD/doc/algfamilies.png)
 
 ### Metrics
 The tool computes the most relevant metrics for evaluating anomaly detectors [6], as they were selected surveying research papers. Built-in metrics are reported and discussed in Section III. This offers a comprehensive evaluation with the default configuration of RELOAD. New metrics can be defined if needed.
