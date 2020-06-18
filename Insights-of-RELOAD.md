@@ -1,17 +1,37 @@
 ## Characteristics of RELOAD
-The peculiarities and characteristics of RELOAD can be described along the following lines.
+Specific characteristics of RELOAD are described in the following lines.
 
 ### Domain
-RELOAD provides functionalities specific for the evaluation of anomaly detection algorithms intended for attack or failure detection. In fact, extensive support is offered for unsupervised algorithms, sliding window algorithms, automated tailoring of features/indicators, profiling of algorithms parameters, and voting strategies.
+RELOAD provides functionalities specific for the evaluation of anomaly detection algorithms intended for binary classification in general. In fact, extensive support is offered for unsupervised algorithms, meta-leraning, sliding window algorithms, automated tailoring of features/indicators, tuning of algorithms parameters.
 
 ### Input/output data
-Our tool can load data from different kinds of data sources, that may either be i) text files, or ii) MySQL databases, while a support for data streams is currently under development. In addition, it provides outputs results in CSV files that can be easily manipulated. Currently, it contains loaders to the attack data sets KDDCup99 [12], NSL-KDD [9], ADFA-LD [13], ISCX2012 [10], and UNSW-NB15 [11], and to the failure data set available in [33].
+Our tool can load data from different kinds of data sources, that may either be CSV or ARFF textual files while a support for data streams is currently under development. In addition, it provides outputs results in CSV files that can be easily manipulated, alongside with PNG images that can be saved by the user, if needed.
 
 ### Feature Selection
 Once datasets are loaded, the user may want and should apply feature selection techniques [16], to filter out indicators that will not provide algorithms with actionable data for the purpose of identifying errors or attacks. While some built-in strategies are customized, e.g., variance, Pearson correlation [16], a big pool of feature selection strategies as information gain stem from the implementations in the WEKA [5] framework.
 
 ### Algorithms
-RELOAD is able to integrate existing algorithms as well as novel algorithms written by RELOAD users. Further, it offers the opportunity to run different algorithms on data sets and collect scores. To facilitate comparison, RELOAD includes 11 algorithms, selected among those already used in research works for failure and intrusion detection. The algorithms are selected from the six main families [1], [15]: clustering (K-Means [2]), statistical (HBOS [20], SPS [8]), classification (SVM [23], Isolation Forest [25]), neighbour-based (kNN [22], ODIN [21]), density-based (LOF [19], COF [26]) and angle-based (ABOD [24], FastABOD [24]). Some of the algorithms were implemented by RELOAD users, while most of them were imported from ELKI, WEKA and RapidMiner. In addition, the tool embeds 6 sliding window algorithms such as SPS [8]. The other 5 sliding windows algorithms are simulated sliding versions of existing algorithms LOF, KNN, ABOD, IsolationForests, KMeans, since no public implementations were made available by authors of sliding window algorithms [38], [39], [40], [41], [42]. Every time a new data point is added to the window, we run the corresponding non-sliding algorithm by using the content of the window as training set. Despite not being optimal in terms of execution time this simulation allows estimating the detection capabilities of non-sliding algorithm when applied to sliding windows. 
+RELOAD is able to integrate existing algorithms as well as novel algorithms written by RELOAD users. Further, it offers the opportunity to run different algorithms on data sets and collect scores. To facilitate comparison, RELOAD includes the following algorithms, which are listed below also reporting on the family(ies) they belong, according to categorizations in [1], [15]: 
+* K-Means [2] - Clustering
+* G-Means[] - Clustering
+* Density-Based Spatial Clustering of Applications with Noise (DBSCAN) [] - Clustering
+* Histogram-based Outlier Score (HBOS) [20] - Statistical
+* One-Class Support Vector Machines (SVM) [23] - Classification
+* Isolation Forest [25] - Classification
+* k-th Nearest Neighbour (kNN, unsupervised variant in [22]) - Neighbour
+* Outlier Detection using Indegree Number (ODIN) [21] - Neighbour 
+* Local Outlier Factor (LOF) [19] - Density, Neighbour
+* COF [26] - Density, Neighbour
+* ABOD [24] - Angle-based
+* FastABOD [24] - Angle-Based, Neighbour
+* Self-Organizing Maps [] - Neural Network
+Some of the algorithms were implemented by RELOAD users, while most of them were imported from 
+* ELKI (KMeans, ABOD, FastABOD, LOF, COF, kNN, ODIN, DBSCAN, SOS, ISOS 
+* WEKA (IsolationForests) or 
+* LibSVM (One-Class SVM) 
+and embedded in the code thanks to the AGPL licensing. We thank authors of these three frameworks for their very relevant work. 
+
+![Algorithms and Families](https://github.com/tommyippoz/RELOAD/blob/Developer/RELOAD/documentation/images/FeatureSelection_UI.png)
 
 ### Metrics
 The tool computes the most relevant metrics for evaluating anomaly detectors [6], as they were selected surveying research papers. Built-in metrics are reported and discussed in Section III. This offers a comprehensive evaluation with the default configuration of RELOAD. New metrics can be defined if needed.
