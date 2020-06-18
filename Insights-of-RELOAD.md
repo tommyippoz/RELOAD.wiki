@@ -42,7 +42,7 @@ Once datasets are loaded, the user may want and should apply feature selection t
 ### Algorithms
 RELOAD is able to integrate existing algorithms as well as novel algorithms written by RELOAD users. Further, it offers the opportunity to run different algorithms on data sets and collect scores. To facilitate comparison, RELOAD includes the following algorithms, which are listed below also reporting on the family(ies) they belong, according to categorizations in [1], [15]: 
 * K-Means [2] - Clustering
-* G-Means[] - Clustering
+* G-Means[49] - Clustering
 * Density-Based Spatial Clustering of Applications with Noise (DBSCAN) [44] - Clustering
 * Histogram-based Outlier Score (HBOS) [20] - Statistical
 * One-Class Support Vector Machines (SVM) [23] - Classification
@@ -53,9 +53,9 @@ RELOAD is able to integrate existing algorithms as well as novel algorithms writ
 * COF [26] - Density, Neighbour
 * ABOD [24] - Angle-based
 * FastABOD [24] - Angle-Based, Neighbour
-* Self-Organizing Maps [] - Neural Network
-* Sparse Density Observers (SDO) [] - Density
-* Local-Density Cluster-based outlier factor (LDCOF) [] - Clustering, Density
+* Self-Organizing Maps [48] - Neural Network
+* Sparse Density Observers (SDO) [47] - Density
+* Local-Density Cluster-based outlier factor (LDCOF) [50] - Clustering, Density
 * Stochastic Outlier Selection (SOS) [46] - Statistical
 * I-Stochastic Outlier Selection (ISOS) [43] - Statistical, Neighbour
 
