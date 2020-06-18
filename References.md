@@ -89,3 +89,12 @@
 [45]	Radovanović, M., Nanopoulos, A., & Ivanović, M. (2014). Reverse nearest neighbors in unsupervised distance-based outlier detection. IEEE transactions on knowledge and data engineering, 27(5), 1369-1382.
 
 [46]	Janssens JHM, Huszar F, Postma EO, van den Herik HJ (2012) Stochastic outlier selection. Technical report TiCC TR 2012-001, Tilburg University, Tilburg Center for Cognition and Communication, Tilburg, The Netherlands
+
+[47]	Vázquez, Félix Iglesias, Tanja Zseby, and Arthur Zimek. "Outlier detection based on low density models." 2018 IEEE International Conference on Data Mining Workshops (ICDMW). IEEE, 2018.
+
+[48]	Kohonen, T. (1997, June). Exploration of very large databases by self-organizing maps. In Proceedings of International Conference on Neural Networks (ICNN'97) (Vol. 1, pp. PL1-PL6). IEEE.
+
+[49]	Hamerly, G., & Elkan, C. (2004). Learning the k in k-means. In Advances in neural information processing systems (pp. 281-288).
+
+[50]	Mennatallah Amer and Markus Goldstein. 2012. Nearest-neighbor and clustering based anomaly detection algorithms for rapidminer. In Conference: Proceedings of the 3rd RapidMiner Community Meeting and Conferernce (RCOMM 2012).
+
